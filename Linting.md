@@ -1,10 +1,5 @@
-## commitlint & semantic-release
-
-_commiitlint_ and _semantic-release_ are two libraries used in the project.
-
-- _commitlint_ currently checks all commit semantics.
-
-- _semantic-release_ will be triggered on commits to main.
+### _ESLint_ 
+Typescript / Javascript linting
 
 ### _commitlint_
 
@@ -17,3 +12,6 @@ Remember squashing your local commits and correct the comment so that it follows
 For commits squash use `git reset --soft` instead of `git rebase -i`, rebase will most likely fail.
 
 Be aware of GitHub PRs feature _reviewers code suggestions_: accepting & commiting suggestions using the GitHub GUI will generate commits with coauthor information in the comment that will break the _commitlint_ rules.
+
+### _semantic-release_ 
+will be triggered on commits to main.
